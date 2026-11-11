@@ -1,0 +1,5 @@
+AutoPopRelease v1.05.000
+
+- Self-resurrection protection, enabled by default.
+- Spirit of Redemption protection.
+- Incoming resurrection now suspends instead of permanently cancelling.

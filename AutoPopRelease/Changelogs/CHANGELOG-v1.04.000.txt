@@ -1,0 +1,5 @@
+AutoPopRelease v1.04.000
+
+- Shows queue/cancel messages.
+- Show countdown/status feedback in chat.
+- Resurrection safety.

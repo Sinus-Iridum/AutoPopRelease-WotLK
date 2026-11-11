@@ -1,0 +1,3 @@
+AutoPopRelease v1.01.000
+
+- Configurable settings.

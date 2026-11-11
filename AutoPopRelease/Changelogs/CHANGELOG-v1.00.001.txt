@@ -1,0 +1,5 @@
+AutoPopRelease v1.00.001
+
+- Added X-AutoPopReleaseBuild and X-Maintainer.
+- Removed the UTF-8 BOMs from the Lua/TOC files.
+- Repackaged it with normal ZIP directory separators.

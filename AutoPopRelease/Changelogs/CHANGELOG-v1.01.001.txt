@@ -1,0 +1,5 @@
+AutoPopRelease v1.01.001
+
+- Fixed all three points.
+- Change the delay slider.
+- Disable/re-enable automatic release.

@@ -1,0 +1,4 @@
+AutoPopRelease v1.06.001
+
+- Replaced the old Blizzard options form with a launcher for the standalone settings
+  window.

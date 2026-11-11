@@ -1,0 +1,6 @@
+AutoPopRelease v1.03.000
+
+- Added a global profile system.
+- Added a proper vertical scrollbar to the same Interface Options page.
+- Added profile controls directly on that page: select, create, delete, reset active
+  profile.

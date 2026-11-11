@@ -1,0 +1,54 @@
+AutoPopRelease for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/AutoPopRelease-WotLK
+
+v1.06.002
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.06.001
+- Replaced the old Blizzard options form with a launcher for the standalone settings
+  window.
+
+v1.06.000
+- Draggable, screen-clamped standalone window with remembered position.
+- Dark/transparent styling with green accent borders.
+- Left-side navigation:.
+
+v1.05.000
+- Self-resurrection protection, enabled by default.
+- Spirit of Redemption protection.
+- Incoming resurrection now suspends instead of permanently cancelling.
+
+v1.04.000
+- Shows queue/cancel messages.
+- Show countdown/status feedback in chat.
+- Resurrection safety.
+
+v1.03.000
+- Added a global profile system.
+- Added a proper vertical scrollbar to the same Interface Options page.
+- Added profile controls directly on that page: select, create, delete, reset active
+  profile.
+
+v1.02.000
+- Delay range is now 0–360 seconds in both the Interface Options slider and /apr
+  delay.
+- The UI displays the upper limit as 6 minutes, so GUI and slash-command limits now
+  match.
+- I did not make the delay unlimited.
+
+v1.01.001
+- Fixed all three points.
+- Change the delay slider.
+- Disable/re-enable automatic release.
+
+v1.01.000
+- Configurable settings.
+
+v1.00.001
+- Added X-AutoPopReleaseBuild and X-Maintainer.
+- Removed the UTF-8 BOMs from the Lua/TOC files.
+- Repackaged it with normal ZIP directory separators.
+

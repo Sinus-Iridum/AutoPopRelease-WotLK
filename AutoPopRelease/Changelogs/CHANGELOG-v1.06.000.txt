@@ -1,0 +1,5 @@
+AutoPopRelease v1.06.000
+
+- Draggable, screen-clamped standalone window with remembered position.
+- Dark/transparent styling with green accent borders.
+- Left-side navigation:.

@@ -1,0 +1,13 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/AutoPopRelease-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: AutoPopRelease
+## Notes: Automatically releases spirit on death with configurable timing, safety rules, global profiles, and a standalone configuration GUI.
+## Author: Sinus_Iridum
+## Version: 1.06.002
+## X-AutoPopReleaseBuild: WotLK 3.3.5a v1.06.002
+## X-Maintainer: Sinus_Iridum
+## SavedVariables: AutoPopReleaseDB
+
+AutoPopRelease.lua
+AutoPopRelease_GUI.lua

@@ -1,0 +1,7 @@
+AutoPopRelease v1.02.000
+
+- Delay range is now 0–360 seconds in both the Interface Options slider and /apr
+  delay.
+- The UI displays the upper limit as 6 minutes, so GUI and slash-command limits now
+  match.
+- I did not make the delay unlimited.
